@@ -31,7 +31,7 @@ public class MainActivity extends AppCompatActivity {
 
         btn = findViewById(R.id.btnCalcular);
         btn.setOnClickListener(v->calcular());
-    }
+    }//cambios
     private void calcular(){
         tempVal = findViewById(R.id.txtNum1);
         Double num1 = Double.parseDouble(tempVal.getText().toString());
